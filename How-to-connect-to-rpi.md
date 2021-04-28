@@ -7,6 +7,9 @@
 done.
 
 # for cli:
+option a: just connect rpi to pc + power and use shortcut link here
+
+option b:
 1. connect rj45 to rpi and pc + power to rpi.
 2. download putty
 3. open putty and enter hostname `raspberrypi`
