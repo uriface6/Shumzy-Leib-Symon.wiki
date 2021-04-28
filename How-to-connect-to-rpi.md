@@ -7,7 +7,7 @@
 done.
 
 # for cli:
-option a: just connect rpi to pc + power and use shortcut link here
+option a: just connect rpi to pc + power and use shortcut link [here](https://github.com/uriface6/Shumzy-Leib-Symon/blob/main/rpi.lnk)
 
 option b:
 1. connect rj45 to rpi and pc + power to rpi.
